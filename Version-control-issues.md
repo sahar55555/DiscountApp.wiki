@@ -1,7 +1,7 @@
 Integrating git, github, and Android Studio has been a major challenge. Aside from endless unexplained configuration nuances and conflicts, the initial checkout, as well as the initial share. Both present problems.
 
 * [Sharing to GitHub](https://github.com/sahar55555/DiscountApp/wiki/Version-control-issues#sharing-to-github)
-* [Importing from GitHub](https://github.com/sahar55555/DiscountApp/wiki/Version-control-issues/_edit#importing-from-github)
+* [Importing from GitHub](https://github.com/sahar55555/DiscountApp/wiki/Version-control-issues#importing-from-github)
 
 ##Sharing to GitHub.
 
