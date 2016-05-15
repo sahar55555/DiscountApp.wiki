@@ -1,1 +1,1 @@
-Here is a custom footer.
+Discount app wiki.
