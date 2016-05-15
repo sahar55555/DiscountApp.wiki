@@ -9,7 +9,7 @@ Integrating git, github, and Android Studio has been a major challenge. Aside fr
 Apparently, the best way to share is (from [Android Studio Git Tutorial](http://javapapers.com/android/android-studio-git-tutorial/)):
 ![Menu listing for Enabling integration](https://raw.githubusercontent.com/sahar55555/DiscountApp/master/help/Enable%20VCS%20integration.png)
 
-As it says in the link, you then Go to “VCS –> Import into Version Control –> Share Project on GitHub”
+As it says in the link, you then Go to “**VCS –> Import into Version Control –> Share Project on GitHu**b”
 
 ### List View
 
