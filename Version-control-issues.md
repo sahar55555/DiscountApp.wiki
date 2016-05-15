@@ -22,7 +22,7 @@ Specifically, these files are missing:
 Apparently these files are local and were skipped by Android Studio's default .gitignore. But Studio cannot load a module without one. So, restart Studio, this time "**Import Project (Eclipse ADT, Gradle, etc.)**" and Studio will undertake an initialization process that involves the creation of those files.
 
 ### Unregistered VCS root.
-You will get a warning saying the root is unregistered, meaning that Studio sees a git repository there but wasn't told about it (even though we just cloned from github!).
+You will get a warning saying the root is unregistered, meaning that Studio sees a git repository there but wasn't told about it _(even though we just cloned from github!?!?)_.
 
 ![Unregistered VCS root](https://raw.githubusercontent.com/sahar55555/DiscountApp/1f7c19d7faae4aa3c4470b47633e11a96505ec0f/help/Unregistered%20VCS%20root%20detected.png)
 
