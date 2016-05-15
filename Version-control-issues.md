@@ -17,6 +17,8 @@ Specifically, these files are missing:
 
 ![Error Loading Project](https://raw.githubusercontent.com/sahar55555/DiscountApp/1f7c19d7faae4aa3c4470b47633e11a96505ec0f/help/Error%20Loading%20Project.png)
 
+**DON'T remove them.** This means the build system will no longer include these files, even though they are required to specify a build target for the module "app." **Keep all** and read below to get Android Studio to create them for you.
+
 Apparently these files are local and were skipped by Android Studio's default .gitignore. But Studio cannot load a module without one. So, restart Studio, this time "**Import Project (Eclipse ADT, Gradle, etc.)**" and Studio will undertake an initialization process that involves the creation of those files.
 
 ### Unregistered VCS root.
