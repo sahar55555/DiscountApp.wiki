@@ -24,4 +24,6 @@ Apparently these files are local and were skipped by Android Studio's default .g
 ### Unregistered VCS root.
 You will get a warning saying the root is unregistered, meaning that Studio sees a git repository there but wasn't told about it (even though we just cloned from github!).
 
-Click on ** Configure **, which takes you to a screen with the offending directory. You can select it, and **click the + sign to add it**. Then **click "apply."**
+![Unregistered VCS root](https://raw.githubusercontent.com/sahar55555/DiscountApp/1f7c19d7faae4aa3c4470b47633e11a96505ec0f/help/Unregistered%20VCS%20root%20detected.png)
+
+Click on **Configure**, which takes you to a screen with the offending directory. You can select it, and **click the + sign to add it**. Then **click "apply."**
