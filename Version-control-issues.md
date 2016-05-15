@@ -15,6 +15,8 @@ Specifically, these files are missing:
 * ProjectName.iml
 * app/app.iml
 
+![Error Loading Project](https://raw.githubusercontent.com/sahar55555/DiscountApp/1f7c19d7faae4aa3c4470b47633e11a96505ec0f/help/Error%20Loading%20Project.png)
+
 Apparently these files are local and were skipped by Android Studio's default .gitignore. But Studio cannot load a module without one. So, restart Studio, this time "**Import Project (Eclipse ADT, Gradle, etc.)**" and Studio will undertake an initialization process that involves the creation of those files.
 
 ### Unregistered VCS root.
