@@ -8,8 +8,16 @@ Apparently, the best way to share is (from [Android Studio Git Tutorial](http://
 As it says in the link, you then Go to “**VCS –> Import into Version Control –> Share Project on GitHub**” You are then prompted for Github account information. You must then "**Add,**" "**Commit,**" and "**Push.**"
 
 ## Importing from GitHub.
-Connecting is no problem: from Android Studio's start screen, you select "Check out project from version control." But then Studio fails to open the project. Specifically, these files are missing:
+Connecting is no problem: from Android Studio's start screen, you select "Check out project from version control." But then Studio fails to open the project.
+
+### Error Loading Project
+Specifically, these files are missing:
 * ProjectName.iml
 * app/app.iml
 
 Apparently these files are local and were skipped by Android Studio's default .gitignore. But Studio cannot load a module without one. So, restart Studio, this time "**Import Project (Eclipse ADT, Gradle, etc.)**" and Studio will undertake an initialization process that involves the creation of those files.
+
+### Unregistered VCS root.
+You will get a warning saying the root is unregistered, meaning that Studio sees a git repository there but wasn't told about it (even though we just cloned from github!).
+
+Click on ** Configure **, which takes you to a screen with the offending directory. You can select it, and **click the + sign to add it**. Then **click "apply."**
