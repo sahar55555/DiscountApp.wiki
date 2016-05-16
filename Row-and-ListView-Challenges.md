@@ -12,10 +12,7 @@ Answers.
 
 1. Row is a layout concept, it's going to be instantiated as a visual item in the list. In order for this, we need to use the inflater class in the adapter and holder classes.
 Lets pretend we're implementing ArrayAdapter from BaseAdapter
-`class ArrayAdapter extends BaseAdapter
-@Override
-public View getView(int position, View view, ViewGroup parent) {
 
-}`
+
 
 Look at [The definition of ArrayAdapter.getView](http://developer.android.com/reference/android/widget/ArrayAdapter.html#getView(int, android.view.View, android.view.ViewGroup))
