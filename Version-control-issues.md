@@ -11,7 +11,7 @@ Apparently, the best way to share is (from [Android Studio Git Tutorial](http://
 As it says in the link, you then Go to “**VCS –> Import into Version Control –> Share Project on GitHub**” You are then prompted for Github account information. You must then "**Add,**" "**Commit,**" and "**Push.**"
 
 ## Importing from GitHub.
-Connecting is no problem: from Android Studio's start screen, you select "Check out project from version control." But then Studio fails to open the project.
+Connecting is no problem: from Android Studio's start screen, you select "**Check out project from version control.**" But then Studio fails to open the project.
 
 ### Error Loading Project
 Specifically, these files are missing:
